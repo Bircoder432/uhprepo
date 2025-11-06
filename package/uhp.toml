@@ -1,0 +1,9 @@
+name = "uhprepo"
+author = "bircoder432"
+version = "0.1.0"
+checksum = "TODO"
+dependencies = []
+
+[src]
+type = "Raw"
+value = "TODO"

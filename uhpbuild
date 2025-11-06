@@ -1,0 +1,12 @@
+#!/bin/bash
+# UHPM Build Script
+# This script will be executed when building the package with 'uhpmk build'
+# The built package should be placed in the 'package' directory
+
+set -e
+
+cargo build --release
+mkdir -p package
+cp target/release/uhprepo package/uhprepo
+cp symlist package/symlist
+cp uhp.toml package/uhp.toml

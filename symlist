@@ -1,0 +1,10 @@
+# Symlink list for package
+# Format: <source_path> <target_path_with_variables>
+#
+# Available variables:
+#   $HOME - user home directory
+#   $XDG_DATA_HOME - user data directory (~/.local/share)
+#   $XDG_CONFIG_HOME - user config directory (~/.config)
+#   $XDG_BIN_HOME - user bin directory (~/.local/bin)
+
+uhprepo $HOME/.local/bin/uhprepo
